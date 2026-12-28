@@ -1,0 +1,91 @@
+# ==============================================================================
+# Unity - Cartelle generate e cache locali (ricreate automaticamente)
+# ==============================================================================
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Asset Store tools e cache Addressables
+/[Aa]ssets/AssetStoreTools*
+/[Aa]ssets/StreamingAssets/aa.meta
+/[Aa]ssets/StreamingAssets/aa/*
+
+# Unity Package Manager cache locale
+/[Aa]ssets/Plugins/Editor/JetBrains*
+
+# ==============================================================================
+# IDE, Visual Studio, VS Code e Rider
+# ==============================================================================
+.vs/
+.vscode/
+.idea/
+.consulo/
+ExportedObj/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# File meta di debug/crash generati automaticamente
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# ==============================================================================
+# Output build, installer e report di errore
+# ==============================================================================
+sysinfo.txt
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.stackdump
+crashlytics-build.properties
+
+# Gradle / Android build cache (se mai esportato per visore standalone VR)
+.gradle/
+local.properties
+
+# ==============================================================================
+# File di sistema operativo (Windows / macOS)
+# ==============================================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ==============================================================================
+# Plugin di terze parti (DOTween - Demigiant)
+# ==============================================================================
+/[Aa]ssets/Plugins/Demigiant/
+/[Aa]ssets/Plugins/Demigiant.meta
+/[Aa]ssets/Demigiant/
+/[Aa]ssets/Demigiant.meta
+
+# ==============================================================================
+# Asset multimediali protetti da copyright
+# ==============================================================================
+# /[Aa]ssets/Audio/Private/
+# /[Aa]ssets/Audio/Private.meta
+# /[Aa]ssets/Textures/Private/
+# /[Aa]ssets/Textures/Private.meta

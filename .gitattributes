@@ -1,0 +1,30 @@
+# Line endings coerenti per codice e file di testo
+* text=auto
+*.cs text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.asmdef text eol=lf
+*.asmref text eol=lf
+
+# File testuali Unity con supporto UnityYAMLMerge
+*.unity text merge=unityyamlmerge diff=unityyamlmerge eol=lf
+*.prefab text merge=unityyamlmerge diff=unityyamlmerge eol=lf
+*.asset text merge=unityyamlmerge diff=unityyamlmerge eol=lf
+*.mat text merge=unityyamlmerge diff=unityyamlmerge eol=lf
+*.controller text merge=unityyamlmerge diff=unityyamlmerge eol=lf
+*.meta text merge=unityyamlmerge diff=unityyamlmerge eol=lf
+
+# File binari
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.tga binary
+*.psd binary
+*.ttf binary
+*.otf binary
+*.mp3 binary
+*.wav binary
+*.ogg binary
+*.pdf binary
+*.fbx binary
+*.blend binary
